@@ -51,6 +51,18 @@ Sales Analysis
 👩‍💻 Project Type
 Hands-on practical project.
 
+How to Use
+
+Clone or download this repository
+Open the .pbix file in Power BI Desktop
+Use the slicers (Month, Region) to filter and explore the data
+Publish to Power BI Service for sharing online
+Author
+
+Sri Vishnupriya
+
+BSC Computer Science with Data Science
+[LinkedIn](https://www.linkedin.com/in/sri-vishnupriya-a-8aa061398/) | GitHub
 ---
 
 Thank you for visiting my project!
