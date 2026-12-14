@@ -53,16 +53,17 @@ Hands-on practical project.
 
 How to Use
 
-Clone or download this repository
-Open the .pbix file in Power BI Desktop
-Use the slicers (Month, Region) to filter and explore the data
-Publish to Power BI Service for sharing online
-Author
+1. Clone or download this repository
+2. Open the `.pbix` file in **Power BI Desktop**
+3. Use the slicers (Month, Region) to filter and explore the data
+4. Publish to Power BI Service for sharing online
 
-Sri Vishnupriya
-
-BSC Computer Science with Data Science
-[LinkedIn](https://www.linkedin.com/in/sri-vishnupriya-a-8aa061398/) | GitHub
 ---
+
+ Author
+
+**Sri Vishnupriya**
+- BSC Computer Science with Data Science
+- [LinkedIn](https://www.linkedin.com/in/sri-vishnupriya-a-8aa061398/) | [GitHub](https://github.com/Ammu0010/)
 
 Thank you for visiting my project!
